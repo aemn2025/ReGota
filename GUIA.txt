@@ -1,0 +1,12 @@
+ReGota • EPN • Grupo 3
+
+1. Extraer y abrir index.html en Chrome o Edge (de preferencia en computadora). Usen SIEMPRE el mismo dispositivo, navegador y dirección: las fichas se guardan ahí. Si mueven o renombran el archivo, o pasan de archivo local a GitHub Pages, descarguen antes un respaldo.
+2. Antes de iniciar la ronda, dejen por escrito las hipótesis y los umbrales. Ensayen una vez y eliminen esa ficha (Equipo > abrir la ficha > Eliminar; el motivo queda anotado).
+3. Una persona por código. Omar R01-06, Andrea R07-12, Carlos R13-18, Alisson R19-24, Dennis R25-30.
+4. El participante acepta, puede firmar con una rúbrica sin nombre, responde la entrevista, prueba el prototipo sin pistas y decide sobre la carta.
+5. El observador completa lugar, dispositivo, modalidad y H1/H2, adjunta fotos (solo si las autorizó; sin rostros) y pulsa "Guardar ficha".
+6. Fotos: subir desde galería o archivos, cámara del teléfono o cámara web. JPG, PNG y WEBP se ven en la ficha. Si el navegador no puede leer un formato (p. ej. HEIC), se guarda el original sin vista previa.
+7. Varios dispositivos: cada uno pulsa "Respaldo para unir dispositivos" y en el equipo principal se cargan en "Unir fichas".
+8. Al final del día: descargar el respaldo. Con 30 fichas: "Descargar TODO (ZIP)" (informe, fichas, fotos, rúbricas, tabla CSV y respaldo).
+9. Umbrales sobre 30: H1 verde 18, amarillo 12. H2 verde 24, amarillo 18. H3 verde 9, amarillo 5. Si hay fichas sin dato válido que podrían cambiar el color, se muestra "Evidencia insuficiente".
+10. Los archivos contienen datos de participantes: no publicarlos en GitHub ni compartirlos fuera del equipo y el docente.
